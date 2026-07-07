@@ -1,0 +1,10 @@
+📄 automatizacion-semana10.txt
+
+• ¿Qué evento activa el flujo?
+Evento: Cuando se registra y guarda un nuevo reporte o incidencia comunitaria en la base de datos o formulario.
+
+• ¿Qué mensaje se enviaría a Telegram?
+Mensaje: "📢 Nuevo reporte registrado. Tipo de problema: [categoría], Sector/Zona: [barrio o sector], Descripción breve: [resumen corto], Fecha: [fecha de registro]. Ingresa al sistema para ver el detalle completo."
+
+• ¿Qué información no debería enviarse por seguridad?
+No se debe compartir: nombres completos, números de documento de identidad, dirección exacta de residencia, teléfonos, datos de salud, ingresos, creencias, contraseñas ni cualquier otro dato personal o sensible que no sea indispensable para la atención del caso.

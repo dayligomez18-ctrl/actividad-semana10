@@ -1,0 +1,14 @@
+¿Qué 2 tareas harías primero?
+
+1. Como ciudadano quiero registrar una incidencia o problema del barrio para dejar evidencia oficial y solicitar atención.
+
+2. Como coordinador quiero recibir una alerta automática en Telegram cuando se ingrese un nuevo reporte para revisarlo rápidamente.
+
+¿Por qué son las más importantes?
+Son la base del sistema: sin permitir registrar reportes no hay información para gestionar, y sin la alerta inmediata se pierde agilidad en la respuesta. Estas dos funcionalidades dan valor desde el primer día para la comunidad y el equipo de veeduría.
+
+¿Qué significa que una tarea esté "terminada"?
+Definición simple con 3 criterios:
+✅ Funciona correctamente en casos reales de prueba.
+✅ Fue probada y validada por al menos una persona del equipo.
+✅ Se documentó su uso básico y no expone datos personales
